@@ -19,6 +19,6 @@ Fresher Full Stack Developer with a growing interest in data analysis and QA/tes
 
 ## Contact me
 
-- 📧 dhanushr878@gmail.com
-- 🔗 LinkedIn: [linkedin.com/in/dhanush-r-45b78726a](https://linkedin.com/in/dhanush-r-45b78726a)
+- 📧 dhanushr0907@gmail.com
+- 🔗 LinkedIn: [https://www.linkedin.com/in/dhanush-r-dev/]
 - 💻 GitHub: [github.com/Dhanushr878](https://github.com/Dhanushr878)
